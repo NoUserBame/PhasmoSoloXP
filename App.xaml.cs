@@ -1,0 +1,1 @@
+using System.Windows; namespace PhasmoSoloXP; public partial class App : Application {}

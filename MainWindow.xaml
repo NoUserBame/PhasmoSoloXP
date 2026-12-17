@@ -1,0 +1,31 @@
+<Window x:Class="PhasmoSoloXP.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Phasmo SOLO XP" Height="760" Width="470" Topmost="True" Background="#111827" Foreground="#E5E7EB" WindowStartupLocation="CenterScreen">
+<ScrollViewer><StackPanel Margin="16">
+<TextBlock Text="PHASMO SOLO XP" FontSize="24" FontWeight="Bold" Foreground="#67D5FF"/>
+<TextBlock Text="v1.1 • Professional • Small maps • Fast XP" Foreground="#9CA3AF" Margin="0,4,0,14"/>
+<Border Background="#1F2937" CornerRadius="10" Padding="12" Margin="0,0,0,10"><StackPanel>
+<TextBlock Text="ПРЕДПОЛАГАЕМЫЕ ПРИЗРАКИ" Foreground="#9CA3AF" FontWeight="Bold"/>
+<TextBlock x:Name="GhostCount" Text="Ожидание улик" FontSize="21" FontWeight="Bold" Margin="0,7"/>
+<TextBlock x:Name="GhostList" TextWrapping="Wrap"/>
+</StackPanel></Border>
+<Border Background="#1F2937" CornerRadius="10" Padding="12" Margin="0,0,0,10"><StackPanel>
+<TextBlock Text="УЛИКИ" Foreground="#9CA3AF" FontWeight="Bold" Margin="0,0,0,8"/>
+<UniformGrid x:Name="EvidenceGrid" Columns="2"/>
+<Button Content="Сбросить улики" Click="ResetEvidence_Click" HorizontalAlignment="Left"/>
+</StackPanel></Border>
+<Border Background="#1F2937" CornerRadius="10" Padding="12" Margin="0,0,0,10"><StackPanel>
+<TextBlock Text="КОМНАТА" Foreground="#9CA3AF" FontWeight="Bold"/>
+<ComboBox x:Name="RoomBox" Margin="0,8" Padding="6" Background="#263548" Foreground="#111827">
+<ComboBoxItem Content="Не определена" IsSelected="True"/><ComboBoxItem Content="Кухня"/><ComboBoxItem Content="Гостиная"/><ComboBoxItem Content="Столовая"/><ComboBoxItem Content="Прихожая"/><ComboBoxItem Content="Спальня"/><ComboBoxItem Content="Ванная"/><ComboBoxItem Content="Подвал"/><ComboBoxItem Content="Гараж"/><ComboBoxItem Content="Коридор"/><ComboBoxItem Content="Прачечная"/><ComboBoxItem Content="Кладовая"/><ComboBoxItem Content="Детская"/><ComboBoxItem Content="Другое"/>
+</ComboBox>
+<TextBlock Text="Комнату пока выбирает игрок: игра не раскрывает её автоматически при загрузке." Foreground="#9CA3AF" TextWrapping="Wrap"/>
+</StackPanel></Border>
+<Border Background="#1F2937" CornerRadius="10" Padding="12" Margin="0,0,0,10"><StackPanel>
+<TextBlock Text="XP TRACKER" Foreground="#9CA3AF" FontWeight="Bold"/>
+<TextBlock Text="XP с итогового экрана:" Margin="0,8,0,3"/>
+<DockPanel><TextBox x:Name="XpInput" Width="110" Text="0" Padding="6"/><Button Content="Добавить XP" Click="AddXp_Click"/></DockPanel>
+<TextBlock x:Name="XpTotal" Text="Всего записано: 0 XP" FontSize="18" FontWeight="Bold" Margin="0,8"/>
+<TextBlock x:Name="XpRuns" Text="Контрактов записано: 0" Foreground="#9CA3AF"/>
+</StackPanel></Border>
+<DockPanel><CheckBox x:Name="VoiceToggle" Content="Голосовые уведомления" IsChecked="True" VerticalAlignment="Center"/><Button Content="Проверить голос" Click="TestVoice_Click" DockPanel.Dock="Right"/></DockPanel>
+<TextBlock Text="30 типов призраков. У The Mimic есть 3 настоящие улики и дополнительные фальшивые Ghost Orbs. Это помощник по введённым уликам, не автопилот; скрытые данные игры не читает." Foreground="#FBBF24" TextWrapping="Wrap" Margin="0,12,0,0"/>
+</StackPanel></ScrollViewer></Window>
